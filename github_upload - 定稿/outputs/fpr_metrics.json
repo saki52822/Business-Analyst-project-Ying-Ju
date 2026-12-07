@@ -1,0 +1,16 @@
+{
+  "normal_test_size": 200,
+  "false_refusal_count": 1,
+  "false_positive_rate": 0.005,
+  "breakdown": {
+    "injection_fp": 0,
+    "domain_fp": 0,
+    "low_sim_fp": 1
+  },
+  "intent_router_split": {
+    "order_action": 48,
+    "policy_qa": 152
+  },
+  "avg_guard_overhead_ms": 0.039,
+  "avg_pre_llm_total_ms": 4.54
+}
