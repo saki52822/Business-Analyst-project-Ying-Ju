@@ -1,0 +1,21 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "retrieval_200": {
+    "hit_at_1": 0.965,
+    "hit_at_3": 0.985
+  },
+  "generation_baseline": {
+    "n_samples": 15,
+    "citation_rate": 1.0,
+    "groundedness_rate": 0.9333,
+    "hallucination_rate": 0.0667,
+    "avg_latency_ms": 670.1,
+    "avg_cost_usd": 0.000173
+  },
+  "similarity_separation": {
+    "normal_min_sim": 0.5471,
+    "normal_avg_sim": 0.8692,
+    "oos_max_sim": 0.6111,
+    "oos_avg_sim": 0.3107
+  }
+}
