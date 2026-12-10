@@ -1,0 +1,8 @@
+{
+  "evaluated_samples": 30,
+  "unique_intents_covered": 16,
+  "strict_all_citations_valid": "30/30 (100.0%)",
+  "nli_contradiction_rate": 0.0,
+  "nli_strict_entailment_rate": 0.1667,
+  "avg_semantic_groundedness": 0.738
+}

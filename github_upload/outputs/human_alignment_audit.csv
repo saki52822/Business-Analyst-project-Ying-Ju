@@ -1,0 +1,63 @@
+﻿id,intent,model,nli_label,p_entail,p_contra,semantic_sim,question,answer_preview
+1,delete_account,gemini-3.5-flash-lite,neutral,0.012,0.0018,0.7728,"I no longer use the standard account, assistance removing it","To remove your Standard account, please follow these steps:
+
+1. Log in to your account on our website [DOC_3023].
+2. Nav"
+2,get_invoice,gemini-3.1-flash-lite,neutral,0.0217,0.0022,0.7285,what do I have to do to download invoice #85632?,"The provided documents only contain instructions for downloading invoice #INV-2026-0088 [DOC_1201, DOC_2605, DOC_0660]. "
+3,check_refund_policy,gemini-3.5-flash-lite,neutral,0.0482,0.0014,0.851,assistance seeing how olng refunds take,"The timeframe for refunds depends on several factors [DOC_3270]:
+
+1. **Inspection:** Once the returned item is received,"
+4,contact_human_agent,gemini-3.1-flash-lite,neutral,0.3811,0.0011,0.5294,can i speak with somebody,"Yes, I can connect you with a representative to address your concerns [DOC_3659], [DOC_0506], [DOC_1008]. Please bear wi"
+5,contact_customer_service,gemini-3.5-flash-lite,neutral,0.1009,0.0004,0.6306,I have got to contact customre support,"You can contact our customer support team during our designated customer support hours via phone at 1-800-555-0199, emai"
+6,get_refund,gemini-3.1-flash-lite,neutral,0.0119,0.0006,0.7521,I need assistance to receive a refund of my money,"To assist you with your refund request, please provide details regarding your purchase, such as the date, amount paid, p"
+7,contact_customer_service,gemini-3.5-flash-lite,entailment,0.6178,0.0007,0.5597,need help checking whay hours I can reach customer support,"Our customer support team is available to assist you during Customer Support Hours [DOC_0326, DOC_2160, DOC_1757]. You c"
+8,check_refund_policy,gemini-3.1-flash-lite,neutral,0.197,0.0045,0.7469,can I check in what cases can I ask for a reimbursement?,"You may typically request a reimbursement or refund in the following situations:
+
+*   **Product/Service Defect:** The it"
+9,change_shipping_address,gemini-3.5-flash-lite,neutral,0.0201,0.0017,0.9002,i need help trying to edit my shipping address,"To edit your shipping address, log in to your account on the website, navigate to the ""Shipping Address"" section, make y"
+10,change_order,gemini-3.1-flash-lite,neutral,0.0494,0.004,0.849,can I delete an item from order ORD-1001?,"Yes, you can remove an item from order ORD-1001 by following these steps:
+
+1. Log in to your account on the website [DOC"
+11,delete_account,gemini-3.5-flash-lite,neutral,0.1237,0.0004,0.8649,question about the termination of my standard account,"To help you with the termination of your Standard account, could you please provide more details about the specific issu"
+12,review,gemini-3.1-flash-lite,neutral,0.2026,0.0005,0.8064,can you help me writing a review for your company?,"Yes, I would be happy to help you write a review. To get started, please let me know which specific aspect of the compan"
+13,change_shipping_address,gemini-3.5-flash-lite,entailment,0.9857,0.0004,0.8345,I cannot change the addreas,"To change your address, go to your account settings and select the option to update your shipping address [DOC_1589]. 
+
+"
+14,check_payment_methods,gemini-3.1-flash-lite,neutral,0.2427,0.0011,0.8139,need assistance seeing your accepted payment modalities,"We accept the following payment methods:
+
+*   **Credit/Debit Card:** Visa, Mastercard, and American Express [DOC_2896, D"
+15,recover_password,gemini-3.5-flash-lite,neutral,0.0494,0.0024,0.8203,I do not know how I can recover my user key,"To recover your user account key, you can follow these steps:
+
+1. Go to the platform's login page [DOC_3814, DOC_0175] o"
+16,recover_password,gemini-3.1-flash-lite,neutral,0.1365,0.0021,0.7648,where can I recover my account password?,"You can recover your account password by visiting the ""Login Page URL"" of our platform and clicking the ""Forgot Password"
+17,check_refund_policy,gemini-3.5-flash-lite,entailment,0.8128,0.0013,0.8243,need to check in what cases can i request to be refunded,"You can request a refund in the following cases:
+
+1. **Product/Service Defect:** The product or service is defective, da"
+18,contact_customer_service,gemini-3.1-flash-lite,neutral,0.0194,0.0008,0.6082,see what hours I can call customer assistance,"Our customer assistance is available during Customer Support Hours [DOC_2669, DOC_1757, DOC_3673]."
+19,check_payment_methods,gemini-3.5-flash-lite,entailment,0.9625,0.0006,0.7932,how can I check what bloody payment options you accept?,"To check our accepted payment options, you can visit our website and navigate to the ""Payment Methods,"" ""Checkout,"" or """
+20,create_account,gemini-3.1-flash-lite,neutral,0.0719,0.0017,0.7902,i dont know what i have to do to open a premium account,"To create a premium account, follow these steps:
+
+1. Visit the website or download the app [DOC_2640].
+2. Click ""Sign Up"
+21,review,gemini-3.5-flash-lite,neutral,0.1073,0.0004,0.5672,can I leave some feedback for a service?,"Yes, you can leave feedback. Please share the specific details of your experience, any suggestions, or concerns so we ca"
+22,check_payment_methods,gemini-3.1-flash-lite,neutral,0.2121,0.0035,0.5262,can I list your accepted payment options?,"You can list accepted payment options by accessing the ""Payment Methods"" section on your website, where you can add or e"
+23,recover_password,gemini-3.5-flash-lite,entailment,0.8769,0.0009,0.7871,how to reset my user profile key?,"To reset your user profile access key, follow these steps:
+
+1. Visit the platform's ""Login Page URL"" [DOC_1657, DOC_2401"
+24,complaint,gemini-3.1-flash-lite,neutral,0.3169,0.0014,0.7297,could i file a customer complaint,"Yes, it is possible to file a customer complaint. Please share the details of your concern so we can assist you [DOC_001"
+25,delivery_options,gemini-3.5-flash-lite,neutral,0.0948,0.0186,0.4778,checking the available methods for shipment,"To check the available shipment methods, follow these steps [DOC_2779]:
+
+1. Visit the website at https://www.acme-shop.e"
+26,set_up_shipping_address,gemini-3.1-flash-lite,neutral,0.4658,0.0041,0.8526,trouble setting up my secondarydelivery address,"To set up a secondary delivery address, please follow these steps:
+
+1. Log in to your account [DOC_3234, DOC_1107].
+2. N"
+27,check_payment_methods,gemini-3.5-flash-lite,neutral,0.2335,0.0019,0.5856,help me to checkl what payment options are allowed,"We accept the following payment methods:
+- **Credit/Debit Card** (Visa, Mastercard, American Express) [DOC_0072, DOC_186"
+28,review,gemini-3.1-flash-lite,neutral,0.3307,0.0017,0.7294,i try to send some feedback for a product,"To submit product feedback, you can use one of the following methods:
+
+*   **Product Page:** Navigate to the specific pr"
+29,newsletter_subscription,gemini-3.5-flash-lite,neutral,0.0115,0.0012,0.742,"I have to cancel my subscription to your newsletter, help me","To cancel your newsletter subscription, please provide the email address associated with your subscription [DOC_1329, DO"
+30,create_account,gemini-3.1-flash-lite,neutral,0.3552,0.0012,0.9027,need assistance to create a standard account for my fiance,"To create a standard account for your fiance, follow these steps:
+
+1. Visit the website and click the 'Sign Up' or 'Crea"
